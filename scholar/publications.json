@@ -110,13 +110,13 @@
   {
     "title": "Kairos: Energy-efficient radio unit control for O-RAN via advanced sleep modes",
     "year": "2025",
-    "citations": 28,
+    "citations": 29,
     "authors": "N/A"
   },
   {
     "title": "O-ran intelligence orchestration framework for quality-driven xapp deployment and sharing",
     "year": "2025",
-    "citations": 28,
+    "citations": 29,
     "authors": "N/A"
   },
   {
@@ -128,7 +128,7 @@
   {
     "title": "Kairos: Energy-Efficient Radio Unit Control for O-RAN via Advanced Sleep Modes",
     "year": "2025",
-    "citations": 4,
+    "citations": 5,
     "authors": "N/A"
   },
   {
@@ -258,19 +258,13 @@
     "authors": "N/A"
   },
   {
-    "title": "OREO: O-RAN intElligence Orchestration of xApp-based network services",
-    "year": "2024",
-    "citations": 14,
-    "authors": "N/A"
-  },
-  {
-    "title": "Mean-field multi-agent contextual bandit for energy-efficient resource allocation in vRANs",
-    "year": "2024",
-    "citations": 14,
-    "authors": "N/A"
-  },
-  {
     "title": "Risk-aware continuous control with neural contextual bandits",
+    "year": "2024",
+    "citations": 15,
+    "authors": "N/A"
+  },
+  {
+    "title": "OREO: O-RAN intElligence Orchestration of xApp-based network services",
     "year": "2024",
     "citations": 14,
     "authors": "N/A"
@@ -279,6 +273,12 @@
     "title": "Design and validation of scalable reconfigurable intelligent surfaces",
     "year": "2024",
     "citations": 14,
+    "authors": "N/A"
+  },
+  {
+    "title": "Mean-field multi-agent contextual bandit for energy-efficient resource allocation in vRANs",
+    "year": "2024",
+    "citations": 13,
     "authors": "N/A"
   },
   {
@@ -512,7 +512,7 @@
   {
     "title": "O-RAN: Disrupting the virtualized RAN ecosystem",
     "year": "2021",
-    "citations": 307,
+    "citations": 308,
     "authors": "N/A"
   },
   {
@@ -524,7 +524,7 @@
   {
     "title": "Nuberu: Reliable RAN virtualization in shared platforms",
     "year": "2021",
-    "citations": 69,
+    "citations": 68,
     "authors": "N/A"
   },
   {
@@ -536,7 +536,7 @@
   {
     "title": "Bayesian online learning for energy-aware resource orchestration in virtualized RANs",
     "year": "2021",
-    "citations": 57,
+    "citations": 58,
     "authors": "N/A"
   },
   {
@@ -758,7 +758,7 @@
   {
     "title": "vrAIn: A deep learning approach tailoring computing and radio resources in virtualized RANs",
     "year": "2019",
-    "citations": 115,
+    "citations": 114,
     "authors": "N/A"
   },
   {
@@ -770,7 +770,7 @@
   {
     "title": "Integrating fronthaul and backhaul networks: Transport challenges and feasibility results",
     "year": "2019",
-    "citations": 33,
+    "citations": 32,
     "authors": "N/A"
   },
   {
@@ -1016,7 +1016,7 @@
   {
     "title": "Device-to-device communications with Wi-Fi Direct: overview and experimentation",
     "year": "2013",
-    "citations": 773,
+    "citations": 774,
     "authors": "N/A"
   },
   {
