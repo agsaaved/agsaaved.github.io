@@ -36,6 +36,12 @@
     "authors": "N/A"
   },
   {
+    "title": "Fully-passive and fast-programmable smart surface",
+    "year": "2026",
+    "citations": 11,
+    "authors": "N/A"
+  },
+  {
     "title": "SPIFF: Selective Preservation of Image Fidelity for Bandwidth-constrained Heterogeneous Networks",
     "year": "2026",
     "citations": 4,
@@ -126,12 +132,6 @@
     "authors": "N/A"
   },
   {
-    "title": "Fully-passive and fast-programmable smart surface",
-    "year": "2025",
-    "citations": 7,
-    "authors": "N/A"
-  },
-  {
     "title": "AegisRAN: A fair and energy-efficient computing resource allocation framework for vRANs",
     "year": "2025",
     "citations": 5,
@@ -146,7 +146,7 @@
   {
     "title": "RISENSE: Long-Range In-Band Wireless Control of Passive Reconfigurable Intelligent Surfaces",
     "year": "2025",
-    "citations": 3,
+    "citations": 4,
     "authors": "N/A"
   },
   {
@@ -396,15 +396,15 @@
     "authors": "N/A"
   },
   {
-    "title": "Fair and scalable orchestration of network and compute resources for virtual edge services",
+    "title": "Virtual radio access network control",
     "year": "2023",
-    "citations": 21,
+    "citations": 23,
     "authors": "N/A"
   },
   {
-    "title": "Virtual radio access network control",
+    "title": "Fair and scalable orchestration of network and compute resources for virtual edge services",
     "year": "2023",
-    "citations": 20,
+    "citations": 21,
     "authors": "N/A"
   },
   {
@@ -476,7 +476,7 @@
   {
     "title": "Anomaly detection and troubleshooting system for a network using machine learning and/or artificial intelligence",
     "year": "2022",
-    "citations": 25,
+    "citations": 26,
     "authors": "N/A"
   },
   {
@@ -500,7 +500,7 @@
   {
     "title": "Reconfigurable intelligent surface-based systems and methods for managing multiple wired connections in wireless data centers",
     "year": "2022",
-    "citations": 10,
+    "citations": 11,
     "authors": "N/A"
   },
   {
@@ -524,7 +524,7 @@
   {
     "title": "O-RAN: Disrupting the virtualized RAN ecosystem",
     "year": "2021",
-    "citations": 313,
+    "citations": 314,
     "authors": "N/A"
   },
   {
@@ -584,7 +584,7 @@
   {
     "title": "System and method for network automation in slice-based network using reinforcement learning",
     "year": "2021",
-    "citations": 18,
+    "citations": 19,
     "authors": "N/A"
   },
   {
@@ -656,7 +656,7 @@
   {
     "title": "Network slicing meets artificial intelligence: An AI-based framework for slice management",
     "year": "2020",
-    "citations": 108,
+    "citations": 107,
     "authors": "N/A"
   },
   {
@@ -704,13 +704,13 @@
   {
     "title": "Method for in-network, dynamic radio access network functional split configuration by radio access network data plane forwarding nodes",
     "year": "2020",
-    "citations": 19,
+    "citations": 20,
     "authors": "N/A"
   },
   {
     "title": "A Q-learning strategy for federation of 5G services",
     "year": "2020",
-    "citations": 13,
+    "citations": 14,
     "authors": "N/A"
   },
   {
@@ -878,7 +878,7 @@
   {
     "title": "5G-crosshaul: An SDN/NFV integrated fronthaul/backhaul transport network architecture",
     "year": "2017",
-    "citations": 143,
+    "citations": 142,
     "authors": "N/A"
   },
   {
