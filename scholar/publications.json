@@ -48,13 +48,13 @@
     "authors": "N/A"
   },
   {
-    "title": "Exploring the Viability of Automated Heuristic Design for 5G LDPC Decoding",
+    "title": "Conflict Mitigation of xApps and Interoperability of O-RAN Components: The ORIGAMI Approach",
     "year": "2026",
-    "citations": 1,
+    "citations": 2,
     "authors": "N/A"
   },
   {
-    "title": "Conflict Mitigation of xApps and Interoperability of O-RAN Components: The ORIGAMI Approach",
+    "title": "Exploring the Viability of Automated Heuristic Design for 5G LDPC Decoding",
     "year": "2026",
     "citations": 1,
     "authors": "N/A"
@@ -116,13 +116,13 @@
   {
     "title": "Telecomrag: Taming telecom standards with retrieval augmented generation and llms",
     "year": "2025",
-    "citations": 46,
+    "citations": 47,
     "authors": "N/A"
   },
   {
     "title": "Kairos: Energy-efficient radio unit control for O-RAN via advanced sleep modes",
     "year": "2025",
-    "citations": 30,
+    "citations": 32,
     "authors": "N/A"
   },
   {
@@ -230,7 +230,7 @@
   {
     "title": "Attacking O-RAN interfaces: Threat modeling, analysis and practical experimentation",
     "year": "2024",
-    "citations": 52,
+    "citations": 53,
     "authors": "N/A"
   },
   {
@@ -392,7 +392,7 @@
   {
     "title": "EdgeBOL: A Bayesian learning approach for the joint orchestration of vRANs and mobile edge AI",
     "year": "2023",
-    "citations": 24,
+    "citations": 25,
     "authors": "N/A"
   },
   {
@@ -404,7 +404,7 @@
   {
     "title": "Fair and scalable orchestration of network and compute resources for virtual edge services",
     "year": "2023",
-    "citations": 21,
+    "citations": 22,
     "authors": "N/A"
   },
   {
@@ -524,13 +524,13 @@
   {
     "title": "O-RAN: Disrupting the virtualized RAN ecosystem",
     "year": "2021",
-    "citations": 314,
+    "citations": 315,
     "authors": "N/A"
   },
   {
     "title": "5Growth: An end-to-end service platform for automated deployment and management of vertical services over 5G networks",
     "year": "2021",
-    "citations": 107,
+    "citations": 108,
     "authors": "N/A"
   },
   {
@@ -572,7 +572,7 @@
   {
     "title": "Orchestrating energy-efficient vRANs: Bayesian learning and experimental results",
     "year": "2021",
-    "citations": 30,
+    "citations": 31,
     "authors": "N/A"
   },
   {
@@ -878,7 +878,7 @@
   {
     "title": "5G-crosshaul: An SDN/NFV integrated fronthaul/backhaul transport network architecture",
     "year": "2017",
-    "citations": 142,
+    "citations": 143,
     "authors": "N/A"
   },
   {
@@ -926,7 +926,7 @@
   {
     "title": "srsLTE: An Open-Source Platform for LTE Evolution and Experimentation",
     "year": "2016",
-    "citations": 536,
+    "citations": 537,
     "authors": "N/A"
   },
   {
