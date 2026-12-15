@@ -36,12 +36,6 @@
     "authors": "N/A"
   },
   {
-    "title": "Fully-passive and fast-programmable smart surface",
-    "year": "2026",
-    "citations": 11,
-    "authors": "N/A"
-  },
-  {
     "title": "SPIFF: Selective Preservation of Image Fidelity for Bandwidth-constrained Heterogeneous Networks",
     "year": "2026",
     "citations": 4,
@@ -63,6 +57,12 @@
     "title": "Automated Heuristic Design for Network Operations",
     "year": "2026",
     "citations": 1,
+    "authors": "N/A"
+  },
+  {
+    "title": "Cloudric: real-time and energy-efficient control of vran resources in shared o-ran clouds",
+    "year": "2026",
+    "citations": 0,
     "authors": "N/A"
   },
   {
@@ -122,13 +122,19 @@
   {
     "title": "Kairos: Energy-efficient radio unit control for O-RAN via advanced sleep modes",
     "year": "2025",
-    "citations": 32,
+    "citations": 33,
     "authors": "N/A"
   },
   {
     "title": "O-ran intelligence orchestration framework for quality-driven xapp deployment and sharing",
     "year": "2025",
     "citations": 29,
+    "authors": "N/A"
+  },
+  {
+    "title": "Fully-passive and fast-programmable smart surface",
+    "year": "2025",
+    "citations": 7,
     "authors": "N/A"
   },
   {
@@ -224,7 +230,7 @@
   {
     "title": "Cloudric: Open radio access network (o-ran) virtualization with shared heterogeneous computing",
     "year": "2024",
-    "citations": 59,
+    "citations": 61,
     "authors": "N/A"
   },
   {
@@ -236,7 +242,7 @@
   {
     "title": "Fair resource allocation in virtualized O-RAN platforms",
     "year": "2024",
-    "citations": 36,
+    "citations": 37,
     "authors": "N/A"
   },
   {
@@ -248,7 +254,7 @@
   {
     "title": "Yinyangran: Resource multiplexing in gpu-accelerated virtualized rans",
     "year": "2024",
-    "citations": 26,
+    "citations": 27,
     "authors": "N/A"
   },
   {
@@ -270,6 +276,12 @@
     "authors": "N/A"
   },
   {
+    "title": "Mean-field multi-agent contextual bandit for energy-efficient resource allocation in vRANs",
+    "year": "2024",
+    "citations": 15,
+    "authors": "N/A"
+  },
+  {
     "title": "Risk-aware continuous control with neural contextual bandits",
     "year": "2024",
     "citations": 15,
@@ -283,12 +295,6 @@
   },
   {
     "title": "OREO: O-RAN intElligence Orchestration of xApp-based network services",
-    "year": "2024",
-    "citations": 14,
-    "authors": "N/A"
-  },
-  {
-    "title": "Mean-field multi-agent contextual bandit for energy-efficient resource allocation in vRANs",
     "year": "2024",
     "citations": 14,
     "authors": "N/A"
@@ -374,7 +380,7 @@
   {
     "title": "Open radio access networks (O-RAN) experimentation platform: Design and datasets",
     "year": "2023",
-    "citations": 52,
+    "citations": 53,
     "authors": "N/A"
   },
   {
@@ -386,7 +392,7 @@
   {
     "title": "Towards sustainable and trustworthy 6G: challenges, enablers, and architectural design",
     "year": "2023",
-    "citations": 32,
+    "citations": 33,
     "authors": "N/A"
   },
   {
@@ -396,15 +402,15 @@
     "authors": "N/A"
   },
   {
-    "title": "Virtual radio access network control",
-    "year": "2023",
-    "citations": 23,
-    "authors": "N/A"
-  },
-  {
     "title": "Fair and scalable orchestration of network and compute resources for virtual edge services",
     "year": "2023",
     "citations": 22,
+    "authors": "N/A"
+  },
+  {
+    "title": "Virtual radio access network control",
+    "year": "2023",
+    "citations": 20,
     "authors": "N/A"
   },
   {
@@ -474,13 +480,13 @@
     "authors": "N/A"
   },
   {
-    "title": "Anomaly detection and troubleshooting system for a network using machine learning and/or artificial intelligence",
+    "title": "Network intelligence for virtualized ran orchestration: The daemon approach",
     "year": "2022",
     "citations": 26,
     "authors": "N/A"
   },
   {
-    "title": "Network intelligence for virtualized ran orchestration: The daemon approach",
+    "title": "Anomaly detection and troubleshooting system for a network using machine learning and/or artificial intelligence",
     "year": "2022",
     "citations": 25,
     "authors": "N/A"
@@ -500,7 +506,7 @@
   {
     "title": "Reconfigurable intelligent surface-based systems and methods for managing multiple wired connections in wireless data centers",
     "year": "2022",
-    "citations": 11,
+    "citations": 10,
     "authors": "N/A"
   },
   {
@@ -524,13 +530,13 @@
   {
     "title": "O-RAN: Disrupting the virtualized RAN ecosystem",
     "year": "2021",
-    "citations": 315,
+    "citations": 313,
     "authors": "N/A"
   },
   {
     "title": "5Growth: An end-to-end service platform for automated deployment and management of vertical services over 5G networks",
     "year": "2021",
-    "citations": 108,
+    "citations": 109,
     "authors": "N/A"
   },
   {
@@ -566,7 +572,7 @@
   {
     "title": "EdgeBOL: Automating energy-savings for mobile edge AI",
     "year": "2021",
-    "citations": 33,
+    "citations": 32,
     "authors": "N/A"
   },
   {
@@ -584,7 +590,7 @@
   {
     "title": "System and method for network automation in slice-based network using reinforcement learning",
     "year": "2021",
-    "citations": 19,
+    "citations": 18,
     "authors": "N/A"
   },
   {
@@ -650,19 +656,19 @@
   {
     "title": "RISMA: Reconfigurable intelligent surfaces enabling beamforming for IoT massive access",
     "year": "2020",
-    "citations": 112,
+    "citations": 113,
     "authors": "N/A"
   },
   {
     "title": "Network slicing meets artificial intelligence: An AI-based framework for slice management",
     "year": "2020",
-    "citations": 107,
+    "citations": 106,
     "authors": "N/A"
   },
   {
     "title": "vrAIn: Deep learning based orchestration for computing and radio resources in vRANs",
     "year": "2020",
-    "citations": 77,
+    "citations": 76,
     "authors": "N/A"
   },
   {
@@ -680,7 +686,7 @@
   {
     "title": "An optimal deployment framework for multi-cloud virtualized radio access networks",
     "year": "2020",
-    "citations": 57,
+    "citations": 58,
     "authors": "N/A"
   },
   {
@@ -704,7 +710,7 @@
   {
     "title": "Method for in-network, dynamic radio access network functional split configuration by radio access network data plane forwarding nodes",
     "year": "2020",
-    "citations": 20,
+    "citations": 19,
     "authors": "N/A"
   },
   {
@@ -770,7 +776,7 @@
   {
     "title": "vrAIn: A deep learning approach tailoring computing and radio resources in virtualized RANs",
     "year": "2019",
-    "citations": 115,
+    "citations": 116,
     "authors": "N/A"
   },
   {
@@ -798,21 +804,21 @@
     "authors": "N/A"
   },
   {
+    "title": "Overbooking network slices through yield-driven end-to-end orchestration",
+    "year": "2018",
+    "citations": 149,
+    "authors": "N/A"
+  },
+  {
     "title": "Fluidran: Optimized vran/mec orchestration",
     "year": "2018",
     "citations": 149,
     "authors": "N/A"
   },
   {
-    "title": "Overbooking network slices through yield-driven end-to-end orchestration",
-    "year": "2018",
-    "citations": 148,
-    "authors": "N/A"
-  },
-  {
     "title": "Joint optimization of edge computing architectures and radio access networks",
     "year": "2018",
-    "citations": 116,
+    "citations": 115,
     "authors": "N/A"
   },
   {
@@ -824,13 +830,13 @@
   {
     "title": "OVNES: Demonstrating 5G network slicing overbooking on real deployments",
     "year": "2018",
-    "citations": 43,
+    "citations": 42,
     "authors": "N/A"
   },
   {
     "title": "LaSR: A supple multi-connectivity scheduler for multi-RAT OFDMA systems",
     "year": "2018",
-    "citations": 31,
+    "citations": 30,
     "authors": "N/A"
   },
   {
@@ -884,7 +890,7 @@
   {
     "title": "Fair coexistence of scheduled and random access wireless networks: Unlicensed LTE/WiFi",
     "year": "2017",
-    "citations": 108,
+    "citations": 109,
     "authors": "N/A"
   },
   {
@@ -902,7 +908,7 @@
   {
     "title": "Cellular access multi-tenancy through small cell virtualization and common RF front-end sharing",
     "year": "2017",
-    "citations": 35,
+    "citations": 34,
     "authors": "N/A"
   },
   {
@@ -926,7 +932,7 @@
   {
     "title": "srsLTE: An Open-Source Platform for LTE Evolution and Experimentation",
     "year": "2016",
-    "citations": 540,
+    "citations": 541,
     "authors": "N/A"
   },
   {
@@ -1004,7 +1010,7 @@
   {
     "title": "Per-frame Energy Consumption in 802.11 Devices and its Implication on Modeling and Design",
     "year": "2014",
-    "citations": 121,
+    "citations": 122,
     "authors": "N/A"
   },
   {
@@ -1028,7 +1034,7 @@
   {
     "title": "Device-to-device communications with Wi-Fi Direct: overview and experimentation",
     "year": "2013",
-    "citations": 777,
+    "citations": 778,
     "authors": "N/A"
   },
   {
