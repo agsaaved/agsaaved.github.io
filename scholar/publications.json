@@ -36,6 +36,12 @@
     "authors": "N/A"
   },
   {
+    "title": "Fully-passive and fast-programmable smart surface",
+    "year": "2026",
+    "citations": 12,
+    "authors": "N/A"
+  },
+  {
     "title": "SPIFF: Selective Preservation of Image Fidelity for Bandwidth-constrained Heterogeneous Networks",
     "year": "2026",
     "citations": 4,
@@ -129,12 +135,6 @@
     "title": "O-ran intelligence orchestration framework for quality-driven xapp deployment and sharing",
     "year": "2025",
     "citations": 29,
-    "authors": "N/A"
-  },
-  {
-    "title": "Fully-passive and fast-programmable smart surface",
-    "year": "2025",
-    "citations": 7,
     "authors": "N/A"
   },
   {
@@ -402,15 +402,15 @@
     "authors": "N/A"
   },
   {
-    "title": "Fair and scalable orchestration of network and compute resources for virtual edge services",
+    "title": "Virtual radio access network control",
     "year": "2023",
-    "citations": 22,
+    "citations": 23,
     "authors": "N/A"
   },
   {
-    "title": "Virtual radio access network control",
+    "title": "Fair and scalable orchestration of network and compute resources for virtual edge services",
     "year": "2023",
-    "citations": 20,
+    "citations": 22,
     "authors": "N/A"
   },
   {
@@ -470,7 +470,7 @@
   {
     "title": "Designing, building, and characterizing RF switch-based reconfigurable intelligent surfaces",
     "year": "2022",
-    "citations": 100,
+    "citations": 101,
     "authors": "N/A"
   },
   {
@@ -480,15 +480,15 @@
     "authors": "N/A"
   },
   {
-    "title": "Network intelligence for virtualized ran orchestration: The daemon approach",
+    "title": "Anomaly detection and troubleshooting system for a network using machine learning and/or artificial intelligence",
     "year": "2022",
-    "citations": 26,
+    "citations": 27,
     "authors": "N/A"
   },
   {
-    "title": "Anomaly detection and troubleshooting system for a network using machine learning and/or artificial intelligence",
+    "title": "Network intelligence for virtualized ran orchestration: The daemon approach",
     "year": "2022",
-    "citations": 25,
+    "citations": 26,
     "authors": "N/A"
   },
   {
@@ -506,7 +506,7 @@
   {
     "title": "Reconfigurable intelligent surface-based systems and methods for managing multiple wired connections in wireless data centers",
     "year": "2022",
-    "citations": 10,
+    "citations": 12,
     "authors": "N/A"
   },
   {
@@ -530,7 +530,7 @@
   {
     "title": "O-RAN: Disrupting the virtualized RAN ecosystem",
     "year": "2021",
-    "citations": 313,
+    "citations": 315,
     "authors": "N/A"
   },
   {
@@ -590,7 +590,7 @@
   {
     "title": "System and method for network automation in slice-based network using reinforcement learning",
     "year": "2021",
-    "citations": 18,
+    "citations": 20,
     "authors": "N/A"
   },
   {
@@ -636,7 +636,7 @@
     "authors": "N/A"
   },
   {
-    "title": "5G-PPP Technology Board: AI and ML\u2013Enablers for Beyond 5G Networks",
+    "title": "5G PPP Technology Board: AI and ML\u2013Enablers for Beyond 5G Networks",
     "year": "2021",
     "citations": 0,
     "authors": "N/A"
@@ -686,7 +686,7 @@
   {
     "title": "An optimal deployment framework for multi-cloud virtualized radio access networks",
     "year": "2020",
-    "citations": 58,
+    "citations": 59,
     "authors": "N/A"
   },
   {
@@ -710,7 +710,7 @@
   {
     "title": "Method for in-network, dynamic radio access network functional split configuration by radio access network data plane forwarding nodes",
     "year": "2020",
-    "citations": 19,
+    "citations": 20,
     "authors": "N/A"
   },
   {
@@ -818,7 +818,7 @@
   {
     "title": "Joint optimization of edge computing architectures and radio access networks",
     "year": "2018",
-    "citations": 115,
+    "citations": 116,
     "authors": "N/A"
   },
   {
@@ -896,7 +896,7 @@
   {
     "title": "5G-crosshaul network slicing: Enabling multi-tenancy in mobile transport networks",
     "year": "2017",
-    "citations": 102,
+    "citations": 103,
     "authors": "N/A"
   },
   {
@@ -932,7 +932,7 @@
   {
     "title": "srsLTE: An Open-Source Platform for LTE Evolution and Experimentation",
     "year": "2016",
-    "citations": 541,
+    "citations": 542,
     "authors": "N/A"
   },
   {
@@ -1034,7 +1034,7 @@
   {
     "title": "Device-to-device communications with Wi-Fi Direct: overview and experimentation",
     "year": "2013",
-    "citations": 778,
+    "citations": 781,
     "authors": "N/A"
   },
   {
