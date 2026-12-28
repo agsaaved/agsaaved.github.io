@@ -122,7 +122,7 @@
   {
     "title": "Telecomrag: Taming telecom standards with retrieval augmented generation and llms",
     "year": "2025",
-    "citations": 49,
+    "citations": 50,
     "authors": "N/A"
   },
   {
@@ -134,7 +134,7 @@
   {
     "title": "O-ran intelligence orchestration framework for quality-driven xapp deployment and sharing",
     "year": "2025",
-    "citations": 29,
+    "citations": 30,
     "authors": "N/A"
   },
   {
@@ -230,7 +230,7 @@
   {
     "title": "Cloudric: Open radio access network (o-ran) virtualization with shared heterogeneous computing",
     "year": "2024",
-    "citations": 63,
+    "citations": 64,
     "authors": "N/A"
   },
   {
@@ -266,7 +266,7 @@
   {
     "title": "Radio resource management design for RSMA: Optimization of beamforming, user admission, and discrete/continuous rates with imperfect SIC",
     "year": "2024",
-    "citations": 19,
+    "citations": 20,
     "authors": "N/A"
   },
   {
@@ -416,7 +416,7 @@
   {
     "title": "Data-driven analysis of the cost-performance trade-off of reconfigurable intelligent surfaces in a production network",
     "year": "2023",
-    "citations": 18,
+    "citations": 19,
     "authors": "N/A"
   },
   {
@@ -884,7 +884,7 @@
   {
     "title": "5G-crosshaul: An SDN/NFV integrated fronthaul/backhaul transport network architecture",
     "year": "2017",
-    "citations": 142,
+    "citations": 143,
     "authors": "N/A"
   },
   {
@@ -932,7 +932,7 @@
   {
     "title": "srsLTE: An Open-Source Platform for LTE Evolution and Experimentation",
     "year": "2016",
-    "citations": 544,
+    "citations": 545,
     "authors": "N/A"
   },
   {
@@ -1010,7 +1010,7 @@
   {
     "title": "Per-frame Energy Consumption in 802.11 Devices and its Implication on Modeling and Design",
     "year": "2014",
-    "citations": 122,
+    "citations": 123,
     "authors": "N/A"
   },
   {
@@ -1034,7 +1034,7 @@
   {
     "title": "Device-to-device communications with Wi-Fi Direct: overview and experimentation",
     "year": "2013",
-    "citations": 781,
+    "citations": 782,
     "authors": "N/A"
   },
   {
@@ -1094,7 +1094,7 @@
   {
     "title": "On the energy efficiency of IEEE 802.11 WLANs",
     "year": "2010",
-    "citations": 38,
+    "citations": 39,
     "authors": "N/A"
   },
   {
